@@ -8,7 +8,7 @@
 - Minecraft 26.2<br>
 - [Fabric Loader](https://fabricmc.net/) (tested with version 0.20.1)<br>
 - [Fabric API](https://modrinth.com/mod/fabric-api/version/0.161.0+26.2) (tested with version 0.161.0)<br>
-- [Geckolib](https://modrinth.com/mod/geckolib/version/qF3gZcbz) (tested with version 5.5.5)
+- [Geckolib](https://modrinth.com/mod/geckolib/version/5.5.5) (tested with version 5.5.5)
 
 ## Features:
 - a Rene Dost mob,<br>
